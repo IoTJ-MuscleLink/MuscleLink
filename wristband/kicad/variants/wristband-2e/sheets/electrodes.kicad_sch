@@ -1,0 +1,4358 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "ad3bc0d2-6de1-5791-8a4d-92c0b60fca83")
+	(paper "A4")
+	(lib_symbols
+		(symbol "Wristband:Electrode"
+			(exclude_from_sim no)
+			(in_bom no)
+			(on_board yes)
+			(in_pos_files no)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "E"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects (font (size 1.27 1.27)))
+			)
+			(property "Value" "Electrode_4x8p6"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects (font (size 1.27 1.27)))
+			)
+			(property "Footprint" "Wristband:Electrode_4x8p6"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects (font (size 1.27 1.27)))
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects (font (size 1.27 1.27)))
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects (font (size 1.27 1.27)))
+			)
+			(symbol "Electrode_1_0"
+				(rectangle
+					(start -2.54 -2.54)
+					(end 2.54 2.54)
+					(stroke (width 0.254) (type solid))
+					(fill (type background))
+				)
+				(pin passive line
+					(at -5.080 0.000 0)
+					(length 2.54)
+					(name "1"
+						(effects (font (size 1.0 1.0)))
+					)
+					(number "1"
+						(effects (font (size 1.0 1.0)))
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+	)
+	(symbol
+		(lib_id "Wristband:Electrode")
+		(at 27.940 30.480 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "5e3e1eed-ce22-56b8-957e-0ddc2c961eb8")
+		(property "Reference" "E1"
+			(at 27.940 26.480 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "Value" "Electrode_4x8p6"
+			(at 27.940 34.480 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "Footprint" "Wristband:Electrode_4x8p6"
+			(at 27.940 30.480 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "Datasheet" ""
+			(at 27.940 30.480 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "Description" ""
+			(at 27.940 30.480 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "SourcePCB" "PCB2"
+			(at 27.940 30.480 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "SourceObjectID" "e2"
+			(at 27.940 30.480 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "SourcePadNumber" "1"
+			(at 27.940 30.480 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "Channel" "CH01"
+			(at 27.940 30.480 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "Role" "IN_A"
+			(at 27.940 30.480 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "Net" "IN0"
+			(at 27.940 30.480 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(pin "1"
+			(uuid "b3ea3f7c-5f21-5725-8c5e-ef257f695520")
+		)
+		(instances
+			(project "wristband-2e"
+				(path "/e6b17a03-9af3-5671-813c-00dbed5ac1d3/b5cc55ac-5f8f-5948-b932-3eda6b4bd1a0"
+					(reference "E1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(global_label "IN0"
+		(shape bidirectional)
+		(at 22.860 30.480 0)
+		(fields_autoplaced yes)
+		(effects
+			(font (size 1.27 1.27))
+			(justify left)
+		)
+		(uuid "4fc18ea6-ec82-5815-9904-046c3188ae5f")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 22.860 30.480 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+	)
+	(symbol
+		(lib_id "Wristband:Electrode")
+		(at 60.960 30.480 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "249c34e4-0657-57fe-be68-9f8e4da9b9aa")
+		(property "Reference" "E2"
+			(at 60.960 26.480 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "Value" "Electrode_4x8p6"
+			(at 60.960 34.480 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "Footprint" "Wristband:Electrode_4x8p6"
+			(at 60.960 30.480 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "Datasheet" ""
+			(at 60.960 30.480 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "Description" ""
+			(at 60.960 30.480 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "SourcePCB" "PCB2"
+			(at 60.960 30.480 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "SourceObjectID" "e3"
+			(at 60.960 30.480 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "SourcePadNumber" "2"
+			(at 60.960 30.480 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "Channel" "CH01"
+			(at 60.960 30.480 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "Role" "IN_B"
+			(at 60.960 30.480 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "Net" "IN1"
+			(at 60.960 30.480 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(pin "1"
+			(uuid "6bf44f04-2193-568d-b4cf-264b6dfefeec")
+		)
+		(instances
+			(project "wristband-2e"
+				(path "/e6b17a03-9af3-5671-813c-00dbed5ac1d3/b5cc55ac-5f8f-5948-b932-3eda6b4bd1a0"
+					(reference "E2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(global_label "IN1"
+		(shape bidirectional)
+		(at 55.880 30.480 0)
+		(fields_autoplaced yes)
+		(effects
+			(font (size 1.27 1.27))
+			(justify left)
+		)
+		(uuid "feedc23c-65b8-59d9-b94c-9886f49a0b11")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 55.880 30.480 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+	)
+	(symbol
+		(lib_id "Wristband:Electrode")
+		(at 93.980 30.480 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "50c7f3d6-6925-53c4-838f-ae848d8c2d1a")
+		(property "Reference" "E3"
+			(at 93.980 26.480 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "Value" "Electrode_4x8p6"
+			(at 93.980 34.480 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "Footprint" "Wristband:Electrode_4x8p6"
+			(at 93.980 30.480 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "Datasheet" ""
+			(at 93.980 30.480 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "Description" ""
+			(at 93.980 30.480 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "SourcePCB" "PCB2"
+			(at 93.980 30.480 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "SourceObjectID" "e4"
+			(at 93.980 30.480 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "SourcePadNumber" "1"
+			(at 93.980 30.480 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "Channel" "CH02"
+			(at 93.980 30.480 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "Role" "IN_A"
+			(at 93.980 30.480 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "Net" "IN2"
+			(at 93.980 30.480 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(pin "1"
+			(uuid "8ff54db9-b617-5a43-9056-4bbca4bc63cb")
+		)
+		(instances
+			(project "wristband-2e"
+				(path "/e6b17a03-9af3-5671-813c-00dbed5ac1d3/b5cc55ac-5f8f-5948-b932-3eda6b4bd1a0"
+					(reference "E3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(global_label "IN2"
+		(shape bidirectional)
+		(at 88.900 30.480 0)
+		(fields_autoplaced yes)
+		(effects
+			(font (size 1.27 1.27))
+			(justify left)
+		)
+		(uuid "3b3fcf41-5068-593d-8411-0dd2ce2d9bb6")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 88.900 30.480 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+	)
+	(symbol
+		(lib_id "Wristband:Electrode")
+		(at 127.000 30.480 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "102fdf03-a317-50b5-b0fd-3b0188769b99")
+		(property "Reference" "E4"
+			(at 127.000 26.480 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "Value" "Electrode_4x8p6"
+			(at 127.000 34.480 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "Footprint" "Wristband:Electrode_4x8p6"
+			(at 127.000 30.480 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "Datasheet" ""
+			(at 127.000 30.480 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "Description" ""
+			(at 127.000 30.480 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "SourcePCB" "PCB2"
+			(at 127.000 30.480 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "SourceObjectID" "e5"
+			(at 127.000 30.480 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "SourcePadNumber" "2"
+			(at 127.000 30.480 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "Channel" "CH02"
+			(at 127.000 30.480 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "Role" "IN_B"
+			(at 127.000 30.480 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "Net" "IN3"
+			(at 127.000 30.480 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(pin "1"
+			(uuid "d796bb5d-c846-543a-bfe9-dfe443e26ce9")
+		)
+		(instances
+			(project "wristband-2e"
+				(path "/e6b17a03-9af3-5671-813c-00dbed5ac1d3/b5cc55ac-5f8f-5948-b932-3eda6b4bd1a0"
+					(reference "E4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(global_label "IN3"
+		(shape bidirectional)
+		(at 121.920 30.480 0)
+		(fields_autoplaced yes)
+		(effects
+			(font (size 1.27 1.27))
+			(justify left)
+		)
+		(uuid "760149b4-cce8-5c12-b6ec-37d9450540a1")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 121.920 30.480 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+	)
+	(symbol
+		(lib_id "Wristband:Electrode")
+		(at 160.020 30.480 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "e7688461-c47f-55e1-be8f-5c943345b44c")
+		(property "Reference" "E5"
+			(at 160.020 26.480 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "Value" "Electrode_4x8p6"
+			(at 160.020 34.480 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "Footprint" "Wristband:Electrode_4x8p6"
+			(at 160.020 30.480 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "Datasheet" ""
+			(at 160.020 30.480 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "Description" ""
+			(at 160.020 30.480 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "SourcePCB" "PCB2"
+			(at 160.020 30.480 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "SourceObjectID" "e7"
+			(at 160.020 30.480 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "SourcePadNumber" "1"
+			(at 160.020 30.480 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "Channel" "CH03"
+			(at 160.020 30.480 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "Role" "IN_A"
+			(at 160.020 30.480 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "Net" "IN4"
+			(at 160.020 30.480 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(pin "1"
+			(uuid "bad130af-05b1-5527-a8a3-efde6bcac08c")
+		)
+		(instances
+			(project "wristband-2e"
+				(path "/e6b17a03-9af3-5671-813c-00dbed5ac1d3/b5cc55ac-5f8f-5948-b932-3eda6b4bd1a0"
+					(reference "E5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(global_label "IN4"
+		(shape bidirectional)
+		(at 154.940 30.480 0)
+		(fields_autoplaced yes)
+		(effects
+			(font (size 1.27 1.27))
+			(justify left)
+		)
+		(uuid "3ea3ec85-b0f6-59e7-b28d-bf423dbc62f7")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 154.940 30.480 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+	)
+	(symbol
+		(lib_id "Wristband:Electrode")
+		(at 193.040 30.480 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "35a40175-818e-5200-8ea9-0318c848e7e1")
+		(property "Reference" "E6"
+			(at 193.040 26.480 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "Value" "Electrode_4x8p6"
+			(at 193.040 34.480 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "Footprint" "Wristband:Electrode_4x8p6"
+			(at 193.040 30.480 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "Datasheet" ""
+			(at 193.040 30.480 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "Description" ""
+			(at 193.040 30.480 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "SourcePCB" "PCB2"
+			(at 193.040 30.480 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "SourceObjectID" "e6"
+			(at 193.040 30.480 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "SourcePadNumber" "2"
+			(at 193.040 30.480 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "Channel" "CH03"
+			(at 193.040 30.480 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "Role" "IN_B"
+			(at 193.040 30.480 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "Net" "IN5"
+			(at 193.040 30.480 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(pin "1"
+			(uuid "d8d1a56e-2142-56b3-af12-07b8e0a4a406")
+		)
+		(instances
+			(project "wristband-2e"
+				(path "/e6b17a03-9af3-5671-813c-00dbed5ac1d3/b5cc55ac-5f8f-5948-b932-3eda6b4bd1a0"
+					(reference "E6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(global_label "IN5"
+		(shape bidirectional)
+		(at 187.960 30.480 0)
+		(fields_autoplaced yes)
+		(effects
+			(font (size 1.27 1.27))
+			(justify left)
+		)
+		(uuid "a2c1bd27-22bd-5714-bd77-a21b06dbc297")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 187.960 30.480 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+	)
+	(symbol
+		(lib_id "Wristband:Electrode")
+		(at 226.060 30.480 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "3001b085-81e4-5282-9361-20384b143a7c")
+		(property "Reference" "E7"
+			(at 226.060 26.480 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "Value" "Electrode_4x8p6"
+			(at 226.060 34.480 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "Footprint" "Wristband:Electrode_4x8p6"
+			(at 226.060 30.480 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "Datasheet" ""
+			(at 226.060 30.480 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "Description" ""
+			(at 226.060 30.480 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "SourcePCB" "PCB2"
+			(at 226.060 30.480 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "SourceObjectID" "e9"
+			(at 226.060 30.480 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "SourcePadNumber" "1"
+			(at 226.060 30.480 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "Channel" "CH04"
+			(at 226.060 30.480 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "Role" "IN_A"
+			(at 226.060 30.480 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "Net" "IN6"
+			(at 226.060 30.480 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(pin "1"
+			(uuid "ca7ce279-eb6e-5f2a-a5cc-efbe75c1c66b")
+		)
+		(instances
+			(project "wristband-2e"
+				(path "/e6b17a03-9af3-5671-813c-00dbed5ac1d3/b5cc55ac-5f8f-5948-b932-3eda6b4bd1a0"
+					(reference "E7")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(global_label "IN6"
+		(shape bidirectional)
+		(at 220.980 30.480 0)
+		(fields_autoplaced yes)
+		(effects
+			(font (size 1.27 1.27))
+			(justify left)
+		)
+		(uuid "3e641a56-5c2b-5a68-9f9d-bf36305b68d4")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 220.980 30.480 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+	)
+	(symbol
+		(lib_id "Wristband:Electrode")
+		(at 259.080 30.480 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "3cd1b1d4-73a8-5cb6-a066-7f82644da387")
+		(property "Reference" "E8"
+			(at 259.080 26.480 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "Value" "Electrode_4x8p6"
+			(at 259.080 34.480 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "Footprint" "Wristband:Electrode_4x8p6"
+			(at 259.080 30.480 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "Datasheet" ""
+			(at 259.080 30.480 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "Description" ""
+			(at 259.080 30.480 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "SourcePCB" "PCB2"
+			(at 259.080 30.480 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "SourceObjectID" "e8"
+			(at 259.080 30.480 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "SourcePadNumber" "2"
+			(at 259.080 30.480 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "Channel" "CH04"
+			(at 259.080 30.480 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "Role" "IN_B"
+			(at 259.080 30.480 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "Net" "IN7"
+			(at 259.080 30.480 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(pin "1"
+			(uuid "09ffb6e4-c1b3-5c85-a528-f5940ae8b7e4")
+		)
+		(instances
+			(project "wristband-2e"
+				(path "/e6b17a03-9af3-5671-813c-00dbed5ac1d3/b5cc55ac-5f8f-5948-b932-3eda6b4bd1a0"
+					(reference "E8")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(global_label "IN7"
+		(shape bidirectional)
+		(at 254.000 30.480 0)
+		(fields_autoplaced yes)
+		(effects
+			(font (size 1.27 1.27))
+			(justify left)
+		)
+		(uuid "e73d5f9e-d6f0-5375-9e6a-f0fc5936917f")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 254.000 30.480 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+	)
+	(symbol
+		(lib_id "Wristband:Electrode")
+		(at 27.940 55.880 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "219ac707-e6fa-5281-8296-fd9ecc2ab626")
+		(property "Reference" "E9"
+			(at 27.940 51.880 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "Value" "Electrode_4x8p6"
+			(at 27.940 59.880 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "Footprint" "Wristband:Electrode_4x8p6"
+			(at 27.940 55.880 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "Datasheet" ""
+			(at 27.940 55.880 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "Description" ""
+			(at 27.940 55.880 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "SourcePCB" "PCB2"
+			(at 27.940 55.880 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "SourceObjectID" "e11"
+			(at 27.940 55.880 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "SourcePadNumber" "1"
+			(at 27.940 55.880 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "Channel" "CH05"
+			(at 27.940 55.880 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "Role" "IN_A"
+			(at 27.940 55.880 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "Net" "IN8"
+			(at 27.940 55.880 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(pin "1"
+			(uuid "37b33cb8-d0b1-5fd8-9a0f-82efa8e90d18")
+		)
+		(instances
+			(project "wristband-2e"
+				(path "/e6b17a03-9af3-5671-813c-00dbed5ac1d3/b5cc55ac-5f8f-5948-b932-3eda6b4bd1a0"
+					(reference "E9")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(global_label "IN8"
+		(shape bidirectional)
+		(at 22.860 55.880 0)
+		(fields_autoplaced yes)
+		(effects
+			(font (size 1.27 1.27))
+			(justify left)
+		)
+		(uuid "fc521c01-43ef-585c-a8f6-6508932c6ea0")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 22.860 55.880 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+	)
+	(symbol
+		(lib_id "Wristband:Electrode")
+		(at 60.960 55.880 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "271881a3-c612-56e1-a074-1822fa4f34a7")
+		(property "Reference" "E10"
+			(at 60.960 51.880 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "Value" "Electrode_4x8p6"
+			(at 60.960 59.880 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "Footprint" "Wristband:Electrode_4x8p6"
+			(at 60.960 55.880 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "Datasheet" ""
+			(at 60.960 55.880 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "Description" ""
+			(at 60.960 55.880 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "SourcePCB" "PCB2"
+			(at 60.960 55.880 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "SourceObjectID" "e10"
+			(at 60.960 55.880 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "SourcePadNumber" "2"
+			(at 60.960 55.880 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "Channel" "CH05"
+			(at 60.960 55.880 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "Role" "IN_B"
+			(at 60.960 55.880 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "Net" "IN9"
+			(at 60.960 55.880 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(pin "1"
+			(uuid "93e221a7-72f7-5d18-8fb7-c00c2a843e06")
+		)
+		(instances
+			(project "wristband-2e"
+				(path "/e6b17a03-9af3-5671-813c-00dbed5ac1d3/b5cc55ac-5f8f-5948-b932-3eda6b4bd1a0"
+					(reference "E10")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(global_label "IN9"
+		(shape bidirectional)
+		(at 55.880 55.880 0)
+		(fields_autoplaced yes)
+		(effects
+			(font (size 1.27 1.27))
+			(justify left)
+		)
+		(uuid "11b470cf-b2c8-5057-8cc2-97fa4f795600")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 55.880 55.880 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+	)
+	(symbol
+		(lib_id "Wristband:Electrode")
+		(at 93.980 55.880 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "bc233e54-28d3-5b98-a947-d8cf2f3472ff")
+		(property "Reference" "E11"
+			(at 93.980 51.880 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "Value" "Electrode_4x8p6"
+			(at 93.980 59.880 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "Footprint" "Wristband:Electrode_4x8p6"
+			(at 93.980 55.880 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "Datasheet" ""
+			(at 93.980 55.880 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "Description" ""
+			(at 93.980 55.880 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "SourcePCB" "PCB2"
+			(at 93.980 55.880 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "SourceObjectID" "e13"
+			(at 93.980 55.880 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "SourcePadNumber" "1"
+			(at 93.980 55.880 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "Channel" "CH06"
+			(at 93.980 55.880 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "Role" "IN_A"
+			(at 93.980 55.880 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "Net" "IN10"
+			(at 93.980 55.880 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(pin "1"
+			(uuid "0045169f-d8f8-5256-aa9f-b4aa0c139f68")
+		)
+		(instances
+			(project "wristband-2e"
+				(path "/e6b17a03-9af3-5671-813c-00dbed5ac1d3/b5cc55ac-5f8f-5948-b932-3eda6b4bd1a0"
+					(reference "E11")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(global_label "IN10"
+		(shape bidirectional)
+		(at 88.900 55.880 0)
+		(fields_autoplaced yes)
+		(effects
+			(font (size 1.27 1.27))
+			(justify left)
+		)
+		(uuid "60d2db4d-8706-59ab-bd28-4b48ec14fa35")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 88.900 55.880 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+	)
+	(symbol
+		(lib_id "Wristband:Electrode")
+		(at 127.000 55.880 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "3b812047-70f5-5a0d-ae2e-a5154526b04b")
+		(property "Reference" "E12"
+			(at 127.000 51.880 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "Value" "Electrode_4x8p6"
+			(at 127.000 59.880 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "Footprint" "Wristband:Electrode_4x8p6"
+			(at 127.000 55.880 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "Datasheet" ""
+			(at 127.000 55.880 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "Description" ""
+			(at 127.000 55.880 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "SourcePCB" "PCB2"
+			(at 127.000 55.880 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "SourceObjectID" "e12"
+			(at 127.000 55.880 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "SourcePadNumber" "2"
+			(at 127.000 55.880 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "Channel" "CH06"
+			(at 127.000 55.880 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "Role" "IN_B"
+			(at 127.000 55.880 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "Net" "IN11"
+			(at 127.000 55.880 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(pin "1"
+			(uuid "87a23440-cd34-5067-809e-e7d626e074b8")
+		)
+		(instances
+			(project "wristband-2e"
+				(path "/e6b17a03-9af3-5671-813c-00dbed5ac1d3/b5cc55ac-5f8f-5948-b932-3eda6b4bd1a0"
+					(reference "E12")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(global_label "IN11"
+		(shape bidirectional)
+		(at 121.920 55.880 0)
+		(fields_autoplaced yes)
+		(effects
+			(font (size 1.27 1.27))
+			(justify left)
+		)
+		(uuid "121213ef-a92e-5cdd-9032-7726662fb520")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 121.920 55.880 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+	)
+	(symbol
+		(lib_id "Wristband:Electrode")
+		(at 160.020 55.880 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "f515247a-5d72-5397-9b37-3f4aef4a4864")
+		(property "Reference" "E13"
+			(at 160.020 51.880 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "Value" "Electrode_4x8p6"
+			(at 160.020 59.880 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "Footprint" "Wristband:Electrode_4x8p6"
+			(at 160.020 55.880 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "Datasheet" ""
+			(at 160.020 55.880 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "Description" ""
+			(at 160.020 55.880 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "SourcePCB" "PCB2"
+			(at 160.020 55.880 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "SourceObjectID" "e15"
+			(at 160.020 55.880 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "SourcePadNumber" "1"
+			(at 160.020 55.880 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "Channel" "CH07"
+			(at 160.020 55.880 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "Role" "IN_A"
+			(at 160.020 55.880 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "Net" "IN12"
+			(at 160.020 55.880 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(pin "1"
+			(uuid "073fa0a2-918b-55ec-8b4c-fc830d0b8bbb")
+		)
+		(instances
+			(project "wristband-2e"
+				(path "/e6b17a03-9af3-5671-813c-00dbed5ac1d3/b5cc55ac-5f8f-5948-b932-3eda6b4bd1a0"
+					(reference "E13")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(global_label "IN12"
+		(shape bidirectional)
+		(at 154.940 55.880 0)
+		(fields_autoplaced yes)
+		(effects
+			(font (size 1.27 1.27))
+			(justify left)
+		)
+		(uuid "f5a13175-211e-5333-a75b-b8e895262aa6")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 154.940 55.880 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+	)
+	(symbol
+		(lib_id "Wristband:Electrode")
+		(at 193.040 55.880 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "ccd38719-c13a-5bad-90f4-a48c7ad003d0")
+		(property "Reference" "E14"
+			(at 193.040 51.880 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "Value" "Electrode_4x8p6"
+			(at 193.040 59.880 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "Footprint" "Wristband:Electrode_4x8p6"
+			(at 193.040 55.880 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "Datasheet" ""
+			(at 193.040 55.880 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "Description" ""
+			(at 193.040 55.880 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "SourcePCB" "PCB2"
+			(at 193.040 55.880 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "SourceObjectID" "e14"
+			(at 193.040 55.880 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "SourcePadNumber" "2"
+			(at 193.040 55.880 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "Channel" "CH07"
+			(at 193.040 55.880 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "Role" "IN_B"
+			(at 193.040 55.880 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "Net" "IN13"
+			(at 193.040 55.880 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(pin "1"
+			(uuid "64f767f3-3096-508a-9963-e1e417802320")
+		)
+		(instances
+			(project "wristband-2e"
+				(path "/e6b17a03-9af3-5671-813c-00dbed5ac1d3/b5cc55ac-5f8f-5948-b932-3eda6b4bd1a0"
+					(reference "E14")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(global_label "IN13"
+		(shape bidirectional)
+		(at 187.960 55.880 0)
+		(fields_autoplaced yes)
+		(effects
+			(font (size 1.27 1.27))
+			(justify left)
+		)
+		(uuid "f97b321d-418e-57a3-aaf1-42f88d256012")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 187.960 55.880 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+	)
+	(symbol
+		(lib_id "Wristband:Electrode")
+		(at 226.060 55.880 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "78d7954a-3471-5d7d-8976-ebb14129fcc3")
+		(property "Reference" "E15"
+			(at 226.060 51.880 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "Value" "Electrode_4x8p6"
+			(at 226.060 59.880 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "Footprint" "Wristband:Electrode_4x8p6"
+			(at 226.060 55.880 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "Datasheet" ""
+			(at 226.060 55.880 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "Description" ""
+			(at 226.060 55.880 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "SourcePCB" "PCB2"
+			(at 226.060 55.880 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "SourceObjectID" "e17"
+			(at 226.060 55.880 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "SourcePadNumber" "1"
+			(at 226.060 55.880 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "Channel" "CH08"
+			(at 226.060 55.880 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "Role" "IN_A"
+			(at 226.060 55.880 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "Net" "IN14"
+			(at 226.060 55.880 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(pin "1"
+			(uuid "9a1f7d9b-7c1f-5a54-aa73-c4c7a0fadb30")
+		)
+		(instances
+			(project "wristband-2e"
+				(path "/e6b17a03-9af3-5671-813c-00dbed5ac1d3/b5cc55ac-5f8f-5948-b932-3eda6b4bd1a0"
+					(reference "E15")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(global_label "IN14"
+		(shape bidirectional)
+		(at 220.980 55.880 0)
+		(fields_autoplaced yes)
+		(effects
+			(font (size 1.27 1.27))
+			(justify left)
+		)
+		(uuid "ab5be7a2-7217-51c1-a38a-bdcf9d247821")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 220.980 55.880 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+	)
+	(symbol
+		(lib_id "Wristband:Electrode")
+		(at 259.080 55.880 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "98a5af03-073b-5d16-9eb2-cd859c2785b2")
+		(property "Reference" "E16"
+			(at 259.080 51.880 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "Value" "Electrode_4x8p6"
+			(at 259.080 59.880 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "Footprint" "Wristband:Electrode_4x8p6"
+			(at 259.080 55.880 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "Datasheet" ""
+			(at 259.080 55.880 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "Description" ""
+			(at 259.080 55.880 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "SourcePCB" "PCB2"
+			(at 259.080 55.880 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "SourceObjectID" "e16"
+			(at 259.080 55.880 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "SourcePadNumber" "2"
+			(at 259.080 55.880 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "Channel" "CH08"
+			(at 259.080 55.880 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "Role" "IN_B"
+			(at 259.080 55.880 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "Net" "IN15"
+			(at 259.080 55.880 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(pin "1"
+			(uuid "53e17dcf-4991-5f73-abc5-63c128c14483")
+		)
+		(instances
+			(project "wristband-2e"
+				(path "/e6b17a03-9af3-5671-813c-00dbed5ac1d3/b5cc55ac-5f8f-5948-b932-3eda6b4bd1a0"
+					(reference "E16")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(global_label "IN15"
+		(shape bidirectional)
+		(at 254.000 55.880 0)
+		(fields_autoplaced yes)
+		(effects
+			(font (size 1.27 1.27))
+			(justify left)
+		)
+		(uuid "f3624bbf-5bc8-5497-a42c-c169ed86b7e0")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 254.000 55.880 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+	)
+	(symbol
+		(lib_id "Wristband:Electrode")
+		(at 27.940 81.280 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "649c8835-3b02-5837-a294-7e31411f43c3")
+		(property "Reference" "E17"
+			(at 27.940 77.280 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "Value" "Electrode_4x8p6"
+			(at 27.940 85.280 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "Footprint" "Wristband:Electrode_4x8p6"
+			(at 27.940 81.280 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "Datasheet" ""
+			(at 27.940 81.280 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "Description" ""
+			(at 27.940 81.280 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "SourcePCB" "PCB2"
+			(at 27.940 81.280 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "SourceObjectID" "e18"
+			(at 27.940 81.280 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "SourcePadNumber" "1"
+			(at 27.940 81.280 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "Channel" "CH09"
+			(at 27.940 81.280 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "Role" "IN_A"
+			(at 27.940 81.280 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "Net" "IN16"
+			(at 27.940 81.280 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(pin "1"
+			(uuid "e6b41ea7-1875-5336-a1e2-67d554cd39cd")
+		)
+		(instances
+			(project "wristband-2e"
+				(path "/e6b17a03-9af3-5671-813c-00dbed5ac1d3/b5cc55ac-5f8f-5948-b932-3eda6b4bd1a0"
+					(reference "E17")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(global_label "IN16"
+		(shape bidirectional)
+		(at 22.860 81.280 0)
+		(fields_autoplaced yes)
+		(effects
+			(font (size 1.27 1.27))
+			(justify left)
+		)
+		(uuid "d1756e06-eced-5552-ab1a-09d684dbf50c")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 22.860 81.280 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+	)
+	(symbol
+		(lib_id "Wristband:Electrode")
+		(at 60.960 81.280 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "20777601-88a7-53bb-ab36-fe04adadc82e")
+		(property "Reference" "E18"
+			(at 60.960 77.280 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "Value" "Electrode_4x8p6"
+			(at 60.960 85.280 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "Footprint" "Wristband:Electrode_4x8p6"
+			(at 60.960 81.280 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "Datasheet" ""
+			(at 60.960 81.280 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "Description" ""
+			(at 60.960 81.280 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "SourcePCB" "PCB2"
+			(at 60.960 81.280 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "SourceObjectID" "e19"
+			(at 60.960 81.280 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "SourcePadNumber" "2"
+			(at 60.960 81.280 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "Channel" "CH09"
+			(at 60.960 81.280 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "Role" "IN_B"
+			(at 60.960 81.280 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "Net" "IN17"
+			(at 60.960 81.280 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(pin "1"
+			(uuid "5a7edfb3-64f0-5532-ba77-92a3a23a5d17")
+		)
+		(instances
+			(project "wristband-2e"
+				(path "/e6b17a03-9af3-5671-813c-00dbed5ac1d3/b5cc55ac-5f8f-5948-b932-3eda6b4bd1a0"
+					(reference "E18")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(global_label "IN17"
+		(shape bidirectional)
+		(at 55.880 81.280 0)
+		(fields_autoplaced yes)
+		(effects
+			(font (size 1.27 1.27))
+			(justify left)
+		)
+		(uuid "cc7ed161-13e2-52e7-9d75-94b4b0943881")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 55.880 81.280 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+	)
+	(symbol
+		(lib_id "Wristband:Electrode")
+		(at 93.980 81.280 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "5ca1d156-fd11-5892-8ad6-113ac0712313")
+		(property "Reference" "E19"
+			(at 93.980 77.280 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "Value" "Electrode_4x8p6"
+			(at 93.980 85.280 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "Footprint" "Wristband:Electrode_4x8p6"
+			(at 93.980 81.280 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "Datasheet" ""
+			(at 93.980 81.280 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "Description" ""
+			(at 93.980 81.280 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "SourcePCB" "PCB2"
+			(at 93.980 81.280 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "SourceObjectID" "e21"
+			(at 93.980 81.280 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "SourcePadNumber" "1"
+			(at 93.980 81.280 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "Channel" "CH10"
+			(at 93.980 81.280 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "Role" "IN_A"
+			(at 93.980 81.280 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "Net" "IN18"
+			(at 93.980 81.280 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(pin "1"
+			(uuid "0dfc44df-8e79-5f4e-ac83-fcdc2b35a6cf")
+		)
+		(instances
+			(project "wristband-2e"
+				(path "/e6b17a03-9af3-5671-813c-00dbed5ac1d3/b5cc55ac-5f8f-5948-b932-3eda6b4bd1a0"
+					(reference "E19")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(global_label "IN18"
+		(shape bidirectional)
+		(at 88.900 81.280 0)
+		(fields_autoplaced yes)
+		(effects
+			(font (size 1.27 1.27))
+			(justify left)
+		)
+		(uuid "026ffce1-e658-5059-8dea-432b1a205401")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 88.900 81.280 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+	)
+	(symbol
+		(lib_id "Wristband:Electrode")
+		(at 127.000 81.280 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "8296969c-148f-58a5-8c1a-f46833eafa8d")
+		(property "Reference" "E20"
+			(at 127.000 77.280 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "Value" "Electrode_4x8p6"
+			(at 127.000 85.280 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "Footprint" "Wristband:Electrode_4x8p6"
+			(at 127.000 81.280 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "Datasheet" ""
+			(at 127.000 81.280 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "Description" ""
+			(at 127.000 81.280 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "SourcePCB" "PCB2"
+			(at 127.000 81.280 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "SourceObjectID" "e20"
+			(at 127.000 81.280 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "SourcePadNumber" "2"
+			(at 127.000 81.280 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "Channel" "CH10"
+			(at 127.000 81.280 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "Role" "IN_B"
+			(at 127.000 81.280 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "Net" "IN19"
+			(at 127.000 81.280 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(pin "1"
+			(uuid "61fb778c-683b-5e04-ac68-f5be065ff7d1")
+		)
+		(instances
+			(project "wristband-2e"
+				(path "/e6b17a03-9af3-5671-813c-00dbed5ac1d3/b5cc55ac-5f8f-5948-b932-3eda6b4bd1a0"
+					(reference "E20")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(global_label "IN19"
+		(shape bidirectional)
+		(at 121.920 81.280 0)
+		(fields_autoplaced yes)
+		(effects
+			(font (size 1.27 1.27))
+			(justify left)
+		)
+		(uuid "0fb81b1f-5107-55e3-8af9-cadc133a28f1")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 121.920 81.280 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+	)
+	(symbol
+		(lib_id "Wristband:Electrode")
+		(at 160.020 81.280 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "10c31cf7-0b75-55aa-9cdb-1b3c7bf4c588")
+		(property "Reference" "E21"
+			(at 160.020 77.280 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "Value" "Electrode_4x8p6"
+			(at 160.020 85.280 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "Footprint" "Wristband:Electrode_4x8p6"
+			(at 160.020 81.280 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "Datasheet" ""
+			(at 160.020 81.280 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "Description" ""
+			(at 160.020 81.280 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "SourcePCB" "PCB2"
+			(at 160.020 81.280 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "SourceObjectID" "e23"
+			(at 160.020 81.280 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "SourcePadNumber" "1"
+			(at 160.020 81.280 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "Channel" "CH11"
+			(at 160.020 81.280 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "Role" "IN_A"
+			(at 160.020 81.280 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "Net" "IN20"
+			(at 160.020 81.280 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(pin "1"
+			(uuid "76f2af9e-d05e-5145-903b-cec36f8e0956")
+		)
+		(instances
+			(project "wristband-2e"
+				(path "/e6b17a03-9af3-5671-813c-00dbed5ac1d3/b5cc55ac-5f8f-5948-b932-3eda6b4bd1a0"
+					(reference "E21")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(global_label "IN20"
+		(shape bidirectional)
+		(at 154.940 81.280 0)
+		(fields_autoplaced yes)
+		(effects
+			(font (size 1.27 1.27))
+			(justify left)
+		)
+		(uuid "77ca3345-a1d9-5da2-9084-4150b6dd980c")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 154.940 81.280 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+	)
+	(symbol
+		(lib_id "Wristband:Electrode")
+		(at 193.040 81.280 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "7ba5efd2-ff6a-5374-b407-6a852e797ff6")
+		(property "Reference" "E22"
+			(at 193.040 77.280 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "Value" "Electrode_4x8p6"
+			(at 193.040 85.280 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "Footprint" "Wristband:Electrode_4x8p6"
+			(at 193.040 81.280 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "Datasheet" ""
+			(at 193.040 81.280 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "Description" ""
+			(at 193.040 81.280 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "SourcePCB" "PCB2"
+			(at 193.040 81.280 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "SourceObjectID" "e22"
+			(at 193.040 81.280 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "SourcePadNumber" "2"
+			(at 193.040 81.280 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "Channel" "CH11"
+			(at 193.040 81.280 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "Role" "IN_B"
+			(at 193.040 81.280 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "Net" "IN21"
+			(at 193.040 81.280 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(pin "1"
+			(uuid "ca373fb2-16cc-5077-b8a4-463ec7511fc9")
+		)
+		(instances
+			(project "wristband-2e"
+				(path "/e6b17a03-9af3-5671-813c-00dbed5ac1d3/b5cc55ac-5f8f-5948-b932-3eda6b4bd1a0"
+					(reference "E22")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(global_label "IN21"
+		(shape bidirectional)
+		(at 187.960 81.280 0)
+		(fields_autoplaced yes)
+		(effects
+			(font (size 1.27 1.27))
+			(justify left)
+		)
+		(uuid "851901ec-b110-5bc0-89b0-76007505162a")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 187.960 81.280 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+	)
+	(symbol
+		(lib_id "Wristband:Electrode")
+		(at 226.060 81.280 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "c7ff2f37-f997-59c2-b24d-486913b145ea")
+		(property "Reference" "E23"
+			(at 226.060 77.280 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "Value" "Electrode_4x8p6"
+			(at 226.060 85.280 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "Footprint" "Wristband:Electrode_4x8p6"
+			(at 226.060 81.280 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "Datasheet" ""
+			(at 226.060 81.280 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "Description" ""
+			(at 226.060 81.280 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "SourcePCB" "PCB2"
+			(at 226.060 81.280 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "SourceObjectID" "e24"
+			(at 226.060 81.280 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "SourcePadNumber" "1"
+			(at 226.060 81.280 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "Channel" "CH12"
+			(at 226.060 81.280 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "Role" "IN_A"
+			(at 226.060 81.280 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "Net" "IN22"
+			(at 226.060 81.280 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(pin "1"
+			(uuid "fd9a92b5-378b-5d9f-9863-7b93eaf6423c")
+		)
+		(instances
+			(project "wristband-2e"
+				(path "/e6b17a03-9af3-5671-813c-00dbed5ac1d3/b5cc55ac-5f8f-5948-b932-3eda6b4bd1a0"
+					(reference "E23")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(global_label "IN22"
+		(shape bidirectional)
+		(at 220.980 81.280 0)
+		(fields_autoplaced yes)
+		(effects
+			(font (size 1.27 1.27))
+			(justify left)
+		)
+		(uuid "190dee48-2fc7-56d3-9168-4fac41f0beff")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 220.980 81.280 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+	)
+	(symbol
+		(lib_id "Wristband:Electrode")
+		(at 259.080 81.280 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "72bb05c8-ab82-5d0a-92c7-8607a2d316b4")
+		(property "Reference" "E24"
+			(at 259.080 77.280 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "Value" "Electrode_4x8p6"
+			(at 259.080 85.280 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "Footprint" "Wristband:Electrode_4x8p6"
+			(at 259.080 81.280 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "Datasheet" ""
+			(at 259.080 81.280 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "Description" ""
+			(at 259.080 81.280 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "SourcePCB" "PCB2"
+			(at 259.080 81.280 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "SourceObjectID" "e25"
+			(at 259.080 81.280 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "SourcePadNumber" "2"
+			(at 259.080 81.280 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "Channel" "CH12"
+			(at 259.080 81.280 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "Role" "IN_B"
+			(at 259.080 81.280 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "Net" "IN23"
+			(at 259.080 81.280 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(pin "1"
+			(uuid "ab2f1a97-1f29-5485-95c1-917221fbf69d")
+		)
+		(instances
+			(project "wristband-2e"
+				(path "/e6b17a03-9af3-5671-813c-00dbed5ac1d3/b5cc55ac-5f8f-5948-b932-3eda6b4bd1a0"
+					(reference "E24")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(global_label "IN23"
+		(shape bidirectional)
+		(at 254.000 81.280 0)
+		(fields_autoplaced yes)
+		(effects
+			(font (size 1.27 1.27))
+			(justify left)
+		)
+		(uuid "5be69946-ef88-56d3-aff9-1b1469363482")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 254.000 81.280 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+	)
+	(symbol
+		(lib_id "Wristband:Electrode")
+		(at 27.940 106.680 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "8c207afe-fea9-52ad-aa6a-a8e67112da75")
+		(property "Reference" "E25"
+			(at 27.940 102.680 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "Value" "Electrode_4x8p6"
+			(at 27.940 110.680 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "Footprint" "Wristband:Electrode_4x8p6"
+			(at 27.940 106.680 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "Datasheet" ""
+			(at 27.940 106.680 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "Description" ""
+			(at 27.940 106.680 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "SourcePCB" "PCB2"
+			(at 27.940 106.680 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "SourceObjectID" "e27"
+			(at 27.940 106.680 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "SourcePadNumber" "1"
+			(at 27.940 106.680 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "Channel" "CH13"
+			(at 27.940 106.680 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "Role" "IN_A"
+			(at 27.940 106.680 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "Net" "IN24"
+			(at 27.940 106.680 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(pin "1"
+			(uuid "a9bebf0b-dc12-580f-afa8-7e4e2c44716a")
+		)
+		(instances
+			(project "wristband-2e"
+				(path "/e6b17a03-9af3-5671-813c-00dbed5ac1d3/b5cc55ac-5f8f-5948-b932-3eda6b4bd1a0"
+					(reference "E25")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(global_label "IN24"
+		(shape bidirectional)
+		(at 22.860 106.680 0)
+		(fields_autoplaced yes)
+		(effects
+			(font (size 1.27 1.27))
+			(justify left)
+		)
+		(uuid "3bca758e-00e8-5e26-a5b8-d71248874c26")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 22.860 106.680 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+	)
+	(symbol
+		(lib_id "Wristband:Electrode")
+		(at 60.960 106.680 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "5dd65aa7-34e3-5260-931c-cfdcab3687b7")
+		(property "Reference" "E26"
+			(at 60.960 102.680 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "Value" "Electrode_4x8p6"
+			(at 60.960 110.680 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "Footprint" "Wristband:Electrode_4x8p6"
+			(at 60.960 106.680 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "Datasheet" ""
+			(at 60.960 106.680 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "Description" ""
+			(at 60.960 106.680 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "SourcePCB" "PCB2"
+			(at 60.960 106.680 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "SourceObjectID" "e26"
+			(at 60.960 106.680 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "SourcePadNumber" "2"
+			(at 60.960 106.680 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "Channel" "CH13"
+			(at 60.960 106.680 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "Role" "IN_B"
+			(at 60.960 106.680 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "Net" "IN25"
+			(at 60.960 106.680 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(pin "1"
+			(uuid "3d0f71f0-5f09-5d46-9d56-ad59ec99b753")
+		)
+		(instances
+			(project "wristband-2e"
+				(path "/e6b17a03-9af3-5671-813c-00dbed5ac1d3/b5cc55ac-5f8f-5948-b932-3eda6b4bd1a0"
+					(reference "E26")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(global_label "IN25"
+		(shape bidirectional)
+		(at 55.880 106.680 0)
+		(fields_autoplaced yes)
+		(effects
+			(font (size 1.27 1.27))
+			(justify left)
+		)
+		(uuid "511b1d57-5f16-5eba-a83c-1d161a0e8b6e")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 55.880 106.680 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+	)
+	(symbol
+		(lib_id "Wristband:Electrode")
+		(at 93.980 106.680 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "d78cb1bf-fa46-5ebc-9e03-98b23c86422c")
+		(property "Reference" "E27"
+			(at 93.980 102.680 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "Value" "Electrode_4x8p6"
+			(at 93.980 110.680 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "Footprint" "Wristband:Electrode_4x8p6"
+			(at 93.980 106.680 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "Datasheet" ""
+			(at 93.980 106.680 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "Description" ""
+			(at 93.980 106.680 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "SourcePCB" "PCB2"
+			(at 93.980 106.680 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "SourceObjectID" "e28"
+			(at 93.980 106.680 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "SourcePadNumber" "1"
+			(at 93.980 106.680 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "Channel" "CH14"
+			(at 93.980 106.680 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "Role" "IN_A"
+			(at 93.980 106.680 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "Net" "IN26"
+			(at 93.980 106.680 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(pin "1"
+			(uuid "f56645a3-33b1-505e-b6a3-f9f547af8400")
+		)
+		(instances
+			(project "wristband-2e"
+				(path "/e6b17a03-9af3-5671-813c-00dbed5ac1d3/b5cc55ac-5f8f-5948-b932-3eda6b4bd1a0"
+					(reference "E27")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(global_label "IN26"
+		(shape bidirectional)
+		(at 88.900 106.680 0)
+		(fields_autoplaced yes)
+		(effects
+			(font (size 1.27 1.27))
+			(justify left)
+		)
+		(uuid "0796cc8a-d790-50ef-aed5-59f9f8cdf8aa")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 88.900 106.680 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+	)
+	(symbol
+		(lib_id "Wristband:Electrode")
+		(at 127.000 106.680 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "0f45a420-b3a0-5c51-8dda-c81981469c87")
+		(property "Reference" "E28"
+			(at 127.000 102.680 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "Value" "Electrode_4x8p6"
+			(at 127.000 110.680 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "Footprint" "Wristband:Electrode_4x8p6"
+			(at 127.000 106.680 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "Datasheet" ""
+			(at 127.000 106.680 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "Description" ""
+			(at 127.000 106.680 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "SourcePCB" "PCB2"
+			(at 127.000 106.680 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "SourceObjectID" "e29"
+			(at 127.000 106.680 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "SourcePadNumber" "2"
+			(at 127.000 106.680 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "Channel" "CH14"
+			(at 127.000 106.680 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "Role" "IN_B"
+			(at 127.000 106.680 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "Net" "IN27"
+			(at 127.000 106.680 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(pin "1"
+			(uuid "6a2f818a-c787-5498-ace4-ef56ea313aa3")
+		)
+		(instances
+			(project "wristband-2e"
+				(path "/e6b17a03-9af3-5671-813c-00dbed5ac1d3/b5cc55ac-5f8f-5948-b932-3eda6b4bd1a0"
+					(reference "E28")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(global_label "IN27"
+		(shape bidirectional)
+		(at 121.920 106.680 0)
+		(fields_autoplaced yes)
+		(effects
+			(font (size 1.27 1.27))
+			(justify left)
+		)
+		(uuid "dedb345d-1352-5354-ada3-38a5b9f16c1f")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 121.920 106.680 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+	)
+	(symbol
+		(lib_id "Wristband:Electrode")
+		(at 160.020 106.680 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "6c83cac1-a3a7-5500-b556-694134054e96")
+		(property "Reference" "E29"
+			(at 160.020 102.680 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "Value" "Electrode_4x8p6"
+			(at 160.020 110.680 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "Footprint" "Wristband:Electrode_4x8p6"
+			(at 160.020 106.680 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "Datasheet" ""
+			(at 160.020 106.680 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "Description" ""
+			(at 160.020 106.680 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "SourcePCB" "PCB2"
+			(at 160.020 106.680 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "SourceObjectID" "e30"
+			(at 160.020 106.680 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "SourcePadNumber" "1"
+			(at 160.020 106.680 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "Channel" "CH15"
+			(at 160.020 106.680 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "Role" "IN_A"
+			(at 160.020 106.680 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "Net" "IN28"
+			(at 160.020 106.680 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(pin "1"
+			(uuid "4cd556a9-f1da-5f69-9c01-3108d768cbf0")
+		)
+		(instances
+			(project "wristband-2e"
+				(path "/e6b17a03-9af3-5671-813c-00dbed5ac1d3/b5cc55ac-5f8f-5948-b932-3eda6b4bd1a0"
+					(reference "E29")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(global_label "IN28"
+		(shape bidirectional)
+		(at 154.940 106.680 0)
+		(fields_autoplaced yes)
+		(effects
+			(font (size 1.27 1.27))
+			(justify left)
+		)
+		(uuid "001a34fb-68c6-5a55-9e13-3b4e5a2e34b6")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 154.940 106.680 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+	)
+	(symbol
+		(lib_id "Wristband:Electrode")
+		(at 193.040 106.680 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "746dd5c9-4747-5513-a32e-b19cdc21abee")
+		(property "Reference" "E30"
+			(at 193.040 102.680 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "Value" "Electrode_4x8p6"
+			(at 193.040 110.680 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "Footprint" "Wristband:Electrode_4x8p6"
+			(at 193.040 106.680 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "Datasheet" ""
+			(at 193.040 106.680 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "Description" ""
+			(at 193.040 106.680 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "SourcePCB" "PCB2"
+			(at 193.040 106.680 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "SourceObjectID" "e31"
+			(at 193.040 106.680 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "SourcePadNumber" "2"
+			(at 193.040 106.680 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "Channel" "CH15"
+			(at 193.040 106.680 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "Role" "IN_B"
+			(at 193.040 106.680 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "Net" "IN29"
+			(at 193.040 106.680 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(pin "1"
+			(uuid "ba3d7bd4-537f-5f99-9213-07973d52da5b")
+		)
+		(instances
+			(project "wristband-2e"
+				(path "/e6b17a03-9af3-5671-813c-00dbed5ac1d3/b5cc55ac-5f8f-5948-b932-3eda6b4bd1a0"
+					(reference "E30")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(global_label "IN29"
+		(shape bidirectional)
+		(at 187.960 106.680 0)
+		(fields_autoplaced yes)
+		(effects
+			(font (size 1.27 1.27))
+			(justify left)
+		)
+		(uuid "2d259162-7f99-52a7-b155-57d4e7e220a3")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 187.960 106.680 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+	)
+	(symbol
+		(lib_id "Wristband:Electrode")
+		(at 226.060 106.680 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "bbede71c-f356-5fda-b78a-158770b65f4e")
+		(property "Reference" "E31"
+			(at 226.060 102.680 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "Value" "Electrode_4x8p6"
+			(at 226.060 110.680 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "Footprint" "Wristband:Electrode_4x8p6"
+			(at 226.060 106.680 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "Datasheet" ""
+			(at 226.060 106.680 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "Description" ""
+			(at 226.060 106.680 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "SourcePCB" "PCB2"
+			(at 226.060 106.680 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "SourceObjectID" "e33"
+			(at 226.060 106.680 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "SourcePadNumber" "1"
+			(at 226.060 106.680 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "Channel" "CH16"
+			(at 226.060 106.680 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "Role" "IN_A"
+			(at 226.060 106.680 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "Net" "IN30"
+			(at 226.060 106.680 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(pin "1"
+			(uuid "1782ecd3-bc5a-5cc3-a0b7-8702b08569ac")
+		)
+		(instances
+			(project "wristband-2e"
+				(path "/e6b17a03-9af3-5671-813c-00dbed5ac1d3/b5cc55ac-5f8f-5948-b932-3eda6b4bd1a0"
+					(reference "E31")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(global_label "IN30"
+		(shape bidirectional)
+		(at 220.980 106.680 0)
+		(fields_autoplaced yes)
+		(effects
+			(font (size 1.27 1.27))
+			(justify left)
+		)
+		(uuid "11e0862f-3a25-5e00-9f1c-c3ec358c4946")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 220.980 106.680 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+	)
+	(symbol
+		(lib_id "Wristband:Electrode")
+		(at 259.080 106.680 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "85fe30e4-068a-5aca-bb55-f5f352a07541")
+		(property "Reference" "E32"
+			(at 259.080 102.680 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "Value" "Electrode_4x8p6"
+			(at 259.080 110.680 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "Footprint" "Wristband:Electrode_4x8p6"
+			(at 259.080 106.680 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "Datasheet" ""
+			(at 259.080 106.680 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "Description" ""
+			(at 259.080 106.680 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "SourcePCB" "PCB2"
+			(at 259.080 106.680 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "SourceObjectID" "e32"
+			(at 259.080 106.680 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "SourcePadNumber" "2"
+			(at 259.080 106.680 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "Channel" "CH16"
+			(at 259.080 106.680 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "Role" "IN_B"
+			(at 259.080 106.680 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "Net" "IN31"
+			(at 259.080 106.680 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(pin "1"
+			(uuid "1f3c0f69-11ee-562f-b6a2-1d09e81861c8")
+		)
+		(instances
+			(project "wristband-2e"
+				(path "/e6b17a03-9af3-5671-813c-00dbed5ac1d3/b5cc55ac-5f8f-5948-b932-3eda6b4bd1a0"
+					(reference "E32")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(global_label "IN31"
+		(shape bidirectional)
+		(at 254.000 106.680 0)
+		(fields_autoplaced yes)
+		(effects
+			(font (size 1.27 1.27))
+			(justify left)
+		)
+		(uuid "74c452b9-51b2-5e16-a024-f823b82b87b0")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 254.000 106.680 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+	)
+
+	(embedded_fonts no)
+)

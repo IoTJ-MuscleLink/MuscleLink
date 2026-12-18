@@ -1,0 +1,61 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "e6b17a03-9af3-5671-813c-00dbed5ac1d3")
+	(paper "A4")
+	(lib_symbols
+
+	)
+	(sheet
+		(at 35.000 35.000)
+		(size 76.2 38.1)
+		(stroke (width 0) (type default))
+		(fill (color 0 0 0 0.0000))
+		(uuid "b5a16b40-3c4d-5d81-be1c-501a3b25b64e")
+		(property "Sheetname" "Interface"
+			(at 35.000 34.238 0)
+			(effects (font (size 1.27 1.27)) (justify left bottom))
+		)
+		(property "Sheetfile" "sheets/interface.kicad_sch"
+			(at 35.000 73.862 0)
+			(effects (font (size 1.27 1.27)) (justify left top))
+		)
+		(instances
+			(project "wristband-2e"
+				(path "/e6b17a03-9af3-5671-813c-00dbed5ac1d3/b5a16b40-3c4d-5d81-be1c-501a3b25b64e"
+					(page "2")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 35.000 105.000)
+		(size 76.2 38.1)
+		(stroke (width 0) (type default))
+		(fill (color 0 0 0 0.0000))
+		(uuid "b5cc55ac-5f8f-5948-b932-3eda6b4bd1a0")
+		(property "Sheetname" "Electrodes"
+			(at 35.000 104.238 0)
+			(effects (font (size 1.27 1.27)) (justify left bottom))
+		)
+		(property "Sheetfile" "sheets/electrodes.kicad_sch"
+			(at 35.000 143.862 0)
+			(effects (font (size 1.27 1.27)) (justify left top))
+		)
+		(instances
+			(project "wristband-2e"
+				(path "/e6b17a03-9af3-5671-813c-00dbed5ac1d3/b5cc55ac-5f8f-5948-b932-3eda6b4bd1a0"
+					(page "3")
+				)
+			)
+		)
+	)
+
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
+)

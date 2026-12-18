@@ -1,0 +1,143 @@
+(footprint "NX2016SA_16MHz"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at -0.122887 0.12634 180)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "fbaf2bb3-60e6-5c37-9ab7-205609ac228a")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "NX2016SA_16MHz"
+		(at -8.610535 -3.14642 180)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "0a921009-1643-527b-b969-184ba3b10aa1")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "e56fa861-7464-5228-a9a7-93a0b4aee326")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "3a58f8dc-715f-5f55-9a22-000f87b1941d")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -1.64973 0.14859)
+		(end -1.64973 1.44907)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "a103862b-f2a1-5f38-8b33-4b7e48e0a5f1")
+	)
+	(fp_line
+		(start -1.35001 -1.15189)
+		(end -1.35001 1.14935)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "b30da124-5807-5a3d-8d7e-4f7f85cd5ef2")
+	)
+	(fp_line
+		(start -0.25019 1.44907)
+		(end -1.64973 1.44907)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "ce9c1e85-e143-53da-97d1-da2ccd9c8fd0")
+	)
+	(fp_line
+		(start 1.35001 -1.15189)
+		(end -1.35001 -1.15189)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "24af3be1-f374-541f-97fd-b77b4867e269")
+	)
+	(fp_line
+		(start 1.35001 -1.15189)
+		(end 1.35001 1.14935)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "9e0d668c-f8bf-59d3-9da7-833c77da08ab")
+	)
+	(fp_line
+		(start 1.35001 1.14935)
+		(end -1.35001 1.14935)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "91d90cbe-1817-560d-86b1-9529e776bf72")
+	)
+	(pad "1" smd rect
+		(at -0.69977 0.54991)
+		(size 0.89916 0.8001)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0)
+		(uuid "a0b0e2c1-32d5-52c3-b175-d4d5a2b30de8")
+	)
+	(pad "2" smd rect
+		(at 0.69977 0.54991)
+		(size 0.89916 0.8001)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0)
+		(uuid "3b08ecb3-9c8b-532c-bc6b-6e278cbeca0e")
+	)
+	(pad "3" smd rect
+		(at 0.69977 -0.54991)
+		(size 0.89916 0.8001)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0)
+		(uuid "7f8ba997-3019-5e0f-a3b0-7ac282f13864")
+	)
+	(pad "4" smd rect
+		(at -0.69977 -0.54991)
+		(size 0.89916 0.8001)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0)
+		(uuid "5b67201a-5bb5-5bde-8158-2e188f5cfb60")
+	)
+	(embedded_fonts no)
+)
